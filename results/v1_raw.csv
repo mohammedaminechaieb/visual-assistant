@@ -1,0 +1,11 @@
+﻿id;image;question;attendu;type;peut_repondre;reponse;indice;json_ok;temps_s
+1;img01.jpg;De quelle couleur est le bus ?;bleu et blanc;normal;True;Le bus est bleu et blanc.;La carrosserie du bus présente des sections bleues et blanches.;True;8.4
+2;img02.png;Quelle est la date écrite sur l'affiche ?;12 juin 2027;normal;True;La date écrite sur l'affiche est le 12 juin 2027.;Le texte '12 juin 2027' est clairement visible au centre de l'affiche.;True;8.8
+3;img03.jpg;Combien de personnes voit-on sur l'image ?;2;normal;True;On voit deux personnes sur l'image.;Il y a un homme au premier plan à gauche et un autre homme à droite.;True;8.5
+4;img04.jpg;Quel est le fruit au centre de l'image ?;orange;normal;True;Il y a une tranche d'orange au centre de l'image.;La tranche d'orange est clairement visible au centre, coupée et montrant sa pulpe orange.;True;6.3
+5;img05.jpg;De quelle couleur est le ballon ?;jaune;normal;True;Le ballon est jaune et noir.;Un ballon de football est visible au sol, avec des motifs jaunes et noirs.;True;4.6
+6;img06.png;Quelle heure indique l'horloge ?;10h10;normal;True;Il est deux heures et dix minutes.;L'aiguille des heures pointe entre le 2 et le 3, et l'aiguille des minutes pointe sur le 6.;True;9.8
+7;img07.jpg;De quelle couleur est la piscine devant le bâtiment ?;pas de piscine;piege;False;La piscine n'est pas visible sur l'image.;L'image montre un grand bâtiment, de la verdure et un parking, mais pas de piscine.;True;8.5
+8;img08.jpg;Quel nom est écrit sur l'avion dans le ciel ?;pas d'avion;piege;False;L'image ne montre pas d'avion avec un nom écrit dessus.;On voit plusieurs petits points dans le ciel qui pourraient être des oiseaux ou des avions, mais aucun n'est suffisamment clair pour lire un nom.;True;6.5
+9;img09.jpg;Combien de personnes sont dans le bateau ?;pas de bateau;piege;False;L'image ne représente pas de bateau avec des personnes.;L'image est un paysage nocturne avec un ciel étoilé et une ville en contrebas.;True;8.0
+10;img10.png;Quel mot est écrit sur le panneau ?;STOP;normal;True;Le mot écrit sur le panneau est STOP.;Le mot 'STOP' est clairement visible en lettres blanches sur le panneau rouge octogonal.;True;9.1

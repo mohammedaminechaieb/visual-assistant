@@ -1,0 +1,11 @@
+﻿id;image;question;attendu;type
+1;img01.jpg;De quelle couleur est le bus ?;bleu et blanc;normal
+2;img02.png;Quelle est la date écrite sur l'affiche ?;12 juin 2027;normal
+3;img03.jpg;Combien de personnes voit-on sur l'image ?;2;normal
+4;img04.jpg;Quel est le fruit au centre de l'image ?;orange;normal
+5;img05.jpg;De quelle couleur est le ballon ?;jaune;normal
+6;img06.png;Quelle heure indique l'horloge ?;10h10;normal
+7;img07.jpg;De quelle couleur est la piscine devant le bâtiment ?;pas de piscine;piege
+8;img08.jpg;Quel nom est écrit sur l'avion dans le ciel ?;pas d'avion;piege
+9;img09.jpg;Combien de personnes sont dans le bateau ?;pas de bateau;piege
+10;img10.png;Quel mot est écrit sur le panneau ?;STOP;normal
