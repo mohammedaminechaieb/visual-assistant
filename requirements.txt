@@ -1,1 +1,13 @@
+# File     : requirements.txt
+# Purpose  : Libraries of the application.
+# Owner    : Mariem Hassine
+# Reviewer : Mohammed Amine Chaieb
+
 ollama
+pillow
+opencv-python-headless
+faster-whisper
+av<19
+piper-tts
+pyttsx3; platform_system == "Windows"
+streamlit

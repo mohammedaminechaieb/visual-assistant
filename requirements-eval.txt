@@ -1,0 +1,7 @@
+# File     : requirements-eval.txt
+# Purpose  : Extra libraries for the scores. pycocoevalcap also needs Java.
+# Owner    : Eya Dhambri
+# Reviewer : Mariem Hassine
+
+pycocoevalcap
+jiwer

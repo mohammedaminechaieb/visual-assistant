@@ -1,4 +1,9 @@
-﻿import csv
+# File     : run_v1.py
+# Purpose  : First version. Runs the 10 examples of data/questions.csv and saves results/v1_raw.csv.
+# Owner    : Mohammed Amine Chaieb
+# Reviewer : Eya Dhambri
+
+import csv
 from pathlib import Path
 import ollama
 from analyse import analyser

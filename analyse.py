@@ -1,4 +1,9 @@
-﻿import json, re, time
+# File     : analyse.py
+# Purpose  : First version. Sends one photo and one typed question to Gemma 4, returns a dictionary.
+# Owner    : Mohammed Amine Chaieb
+# Reviewer : Eya Dhambri
+
+import json, re, time
 import ollama
 
 CONSIGNE = """Tu aides une personne malvoyante à comprendre une image.

@@ -1,4 +1,9 @@
-﻿import csv, os
+# File     : grade_v1.py
+# Purpose  : First version. Grades the 10 answers by hand and creates the table of the report.
+# Owner    : Mohammed Amine Chaieb
+# Reviewer : Eya Dhambri
+
+import csv, os
 
 with open("results/v1_raw.csv", encoding="utf-8-sig") as f:
     lignes = list(csv.DictReader(f, delimiter=";"))

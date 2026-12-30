@@ -1,0 +1,19 @@
+# File     : requirements-ram.txt
+# Purpose  : Libraries of RAM++ (Python 3.12). Installed by deploy/setup_ram.ps1 in .venv-ram, never in .venv.
+# Owner    : Mohammed Amine Chaieb
+# Reviewer : Eya Dhambri
+
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.40.2
+timm==0.4.12
+fairscale==0.4.4
+setuptools<81
+wheel
+numpy<2
+scipy
+pillow
+ftfy
+regex
+tqdm
+huggingface_hub
