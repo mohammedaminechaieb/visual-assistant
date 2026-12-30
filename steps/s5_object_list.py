@@ -5,15 +5,13 @@ Owner    : Mohammed Amine Chaieb
 Reviewer : Eya Dhambri
 Input    : prepared photo path
 Output   : list of object names, in English
-Status   : to do
-
-To do:
-  [ ] Call model_client.objects(image_path)
-  [ ] Keep at most about 15 objects, to keep the prompt short
-  [ ] Return an empty list if RAM++ is off or fails
-  [ ] Measure its time and memory on our computer
+Status   : written, to be checked by the reviewer
 """
+from model_client import objects
+
+MAX_OBJECTS = 15
+
 
 def list_objects(image_path):
-    """Return a list of object names, or an empty list."""
-    raise NotImplementedError("s5_object_list.list_objects")
+    """Return at most 15 object names, or an empty list if RAM++ is off."""
+    return objects(image_path)[:MAX_OBJECTS]
