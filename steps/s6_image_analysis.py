@@ -21,9 +21,10 @@ TEXTS = {
         "answer": "Tâche : réponds à cette question en une phrase courte : ",
         "objects": "Un détecteur automatique propose ces objets, en anglais : {}. Cette liste peut "
                    "contenir des erreurs. N'utilise que les objets que tu vois vraiment.",
-        "abstain": "Si l'image ne permet pas de répondre, mets can_answer à false et dis-le dans answer. "
-                   "N'invente rien. Mets readable à false si la photo est trop floue ou trop sombre.",
-        "json": "Réponds seulement avec un objet JSON contenant : ",
+        "abstain": "N'invente rien. Si l'image ne permet pas de répondre, can_answer vaut false, et answer est "
+                   "une phrase complète qui dit à la personne ce qui n'est pas visible. "
+                   "readable vaut false si la photo est trop floue ou trop sombre.",
+        "json": "Écris answer et evidence en français. Réponds seulement avec un objet JSON contenant : ",
         "retry": "Ta réponse n'est pas un JSON valide. Renvoie seulement l'objet JSON demandé.",
     },
     "en": {
@@ -34,9 +35,10 @@ TEXTS = {
         "answer": "Task: answer this question in one short sentence: ",
         "objects": "An automatic detector suggests these objects: {}. This list may contain mistakes. "
                    "Use only the objects that you really see.",
-        "abstain": "If the image does not allow an answer, set can_answer to false and say so in answer. "
-                   "Do not invent anything. Set readable to false if the photo is too blurry or too dark.",
-        "json": "Reply only with a JSON object containing: ",
+        "abstain": "Do not invent anything. If the image does not allow an answer, can_answer is false, and answer "
+                   "is a complete sentence that tells the person what is not visible. "
+                   "readable is false if the photo is too blurry or too dark.",
+        "json": "Write answer and evidence in English. Reply only with a JSON object containing: ",
         "retry": "Your reply is not valid JSON. Send only the requested JSON object.",
     },
 }
@@ -61,8 +63,9 @@ def read_json(text):
         data = json.loads(text[text.index("{"):text.rindex("}") + 1])
     except ValueError:
         return None
-    if not isinstance(data.get("answer"), str) or not data["answer"].strip():
-        return None
+    answer = data.get("answer")
+    if not isinstance(answer, str) or answer.strip().lower() in ("", "answer", "can_answer", "true", "false"):
+        return None  # empty, or the name of a key instead of a sentence
     return data
 
 
